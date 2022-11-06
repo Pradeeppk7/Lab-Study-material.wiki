@@ -63,6 +63,7 @@ to the SV supply voltage through a current limiting resistor and the cathodé of
 connected to the respective port pin lines. For an LED segment to lit in the Common anode LED
 configuration, the port pin to which the cathode of the LED segment is connected should be at logic
 0.
+
 7 – segment LED display is popular choice for low cost embedded applications like, public
 telephone call monitoring devices, point of scale terminals, etc..
 Optocoupler: Optocoupler is , also called photocoupler, or optical isolator, is a component that
@@ -76,6 +77,7 @@ receiver, which converts the modulated light or IR back into an electrical signa
 light, the input and output circuits are electrically isolated from each other.
 Optocoupler is available as ICs from different semiconductor manufacturers. The MCT2M IC from
 Fairchild semiconductor is an example for optocoupler IC.
+
 STEPPER MOTOR
 A stepper motor 1s an electro-mechanical device which generates discrete displacement (motion) in
 response, to de electrical signals. It differs from the normal de motor in its operation. The de motor
@@ -83,9 +85,11 @@ produces continuous rotation on applying de voltage whereas a stepper motor prod
 rotation in response to the de voltage applied to it. Stepper motors are widely used in industrial
 embedded applications, consumer electronic products and robotics control systems. The feed
 mechanism of a printer/fax makes use of stepper motors for its functioning.
+
 Based on the coil winding arrangements, a two-phase stepper motor is classified into two. They are:
 1. Unipolar
 2. Bipolar
+
 1. Unipolar
 A unipolar stepper motor contains two windings per phase. The direction of rotation (clockwise
 or anticlockwise) of a stepper motor is controlled by changing the direction of current flow.
@@ -95,6 +99,7 @@ coils are connected.
 Figure 2.18 illustrates the working of a two-phase unipolar stepper motor.
 The coils are represented as A, B, C and D. Coils A and C carry current in opposite directions for
 phase 1 (only one of them will be carrying current one at a time)
+
 2.Bipolar:
 A bipolar stepper motor contains single winding per phase.For reversing the motor rotation the
 current flow through the winding is reversed dynamically. It requires complex circuitry for current
@@ -149,6 +154,7 @@ COIL D
 6 L L H H
 7 L L L H
 8 H L L H
+
 The rotation of the stepper motor can be reversed by reversing the order in which the coil is
 energized ,Two-phase unipolar stepper motors are the popular choice for embedded applications.
 The current requirement for stepper motor is little high and hence the port pins of a
@@ -162,6 +168,7 @@ SV stepper motor. Simple driving circuit can also be built using transistors.
 The following circuit diagram (Fig 2.20 ) illustrates the interfacing of a stepper motor through
 driver circuit connected to the port pins of a microcontroller/processor.
 Fig 2.20 Interfacing of a Stepper Motor
+
 Push Button
 Push Button Switch It is an input device. Push button switch comes in two configurations,
 namely “Push to Make’ and ‘Push to Break’. In the ‘Push to Make’ configuration, the switch is
@@ -176,9 +183,12 @@ way in which the push button interfaced to the controller, it can generate eithe
 ‘LOW’ pulse. Figure 2.23 illustrates how the pushbutton can be used for generating “LOW” and
 ‘HIGH’pulses.
 Fig 2.23 PushButton LOW and HIGH pulse
+
+
 EXERCISE 2
 Study about Industrial Revolution and Cyber physical system opportunities
 and challenges.
+
 A cyber-physical system (CPS) or intelligent system is a computer
 system in which a mechanism is controlled or monitored by computerbased algorithms. In cyber-physical systems, physical and software components
 are deeply intertwined, able to operate on different spatial and temporal scales,
@@ -191,12 +201,14 @@ link between the computational and physical elements. CPS is also similar to
 the Internet of Things (IoT), sharing the same basic architecture; nevertheless, CPS
 presents a higher combination and coordination between physical and
 computational elements.
+
 Examples of CPS include smart grid, autonomous
 automobile systems, medical monitoring, industrial control
 systems, robotics systems, and automatic pilot avionics.Precursors of cyberphysical systems can be found in areas as diverse
 as aerospace, automotive, chemical processes, civil infrastructure,
 energy, healthcare, manufacturing, transportation, entertainment, and consumer
 appliances.
+
 INDUSTRY 4.0
 Industry 4.0 refers to the fourth industrial revolution, although it is concerned with
 areas that are not usually classified as industry applications in their own right, such
@@ -208,7 +220,9 @@ revolved around mass production and assembly lines using electricity.The third
 industrial revolution came with electronics, I.T. systems and automation, which led
 to the fourth industrial revolution that is associated with cyber physical systems.
 Figure 1: Industry 4.0
+
 Industry 4.0 Technologies
+
 Generally-speaking, Industry 4.0 describes the growing trend towards automation
 and data exchange in technology and processes within the manufacturing industry,
 including:
@@ -238,6 +252,7 @@ transparency and technical assistance for decentralised decisions.
 In short, this should allow for digital transformation. This will allow for automated
 and autonomous manufacturing with joined-up systems that can cooperate with
 each other.
+
 The technology will help solve problems and track processes, while also increasing
 productivity.
 Example of the Industry 4.0 Revolution
@@ -258,6 +273,7 @@ elements, and analyzing trade-offs between them. Recent advances show that
 coupling disciplines by using co-simulation will allow disciplines to cooperate
 without enforcing new tools or design methods. Results from the MODELISAR
 project show that this approach is viable by proposing a new standard for cosimulation in the form of the Functional Mock-up Interface.
+
 CYBER PHYSICAL SYSTEM OPPORTUNITIES
 The science of CPS has the capability to impact technology in a wide
 variety of industries and organizations, and CPS allows us to imagine, create,
@@ -277,6 +293,7 @@ acceleration of technological progress — progress that positively impacts coun
 fields, organizations and ultimately, the lives of others.
 Here are just a few ways in which the benefits of CPS technology have impacted
 different industries:
+
 Smart city management
 TechTarget defines a smart city as “a municipality that uses information and
 communication technologies to increase operational efficiency, share information
@@ -285,6 +302,7 @@ welfare.” A smart city ecosystem is complex, including systems related to
 intelligent traffic management, emergency response technologies and public safety
 solutions — the use of cyber-physical systems technology is paramount in
 planning, implementing and improving the optimization of smart cities.
+
 Infrastructure
 In 2021, the United States’ infrastructure received a C- rating from
 the American Society of Civil Engineers’ Report Card for America’s
@@ -297,17 +315,20 @@ CPS engineers must master cutting-edge technologies in order to upgrade
 existing city infrastructure systems — many of which have not been updated in
 years. Bringing novel technologies to physical frameworks allows for more
 upgrades to critical infrastructure.
+
 Automotive
 IoT and CPS technology have made specific advancements in smart car
 technologies that can make vehicle transportation safer; “blind-spot monitoring,
 lane-departure warning and forward collision warning” are just three features that,
 if implemented in all cars in the United States, could reduce the number of crashes
 and in turn, save millions of dollars a year.
+
 Agriculture
 Sometimes referred to as smart agriculture or digital farming, CPS-related
 technology has resulted in advancements that help drive efficiencies on farms:
 from drones and satellites that relay images related to plant health to smart sensors
 on tractors or harvesters that provide information on soil type and condition.
+
 Sustainability
 Society continues to seek more solutions to today’s overwhelming need for
 sustainable practices in business, health care and countless other industries, and
@@ -315,17 +336,20 @@ CPS technology often makes the advancement of these solutions possible —
 solutions such as public electric transport, affordable energy storage, accessible
 solar power and clean recycling initiatives are a direct result of IoT and CPS
 technology.
+
 Security
 The emergence of smart technology has increased security measures in a
 variety of ways. “From mobile app development for real-time remote monitoring
 to fully fledged intelligent surveillance systems,” CPS technology has empowered
 smart security to advance and improve.
+
 Health care
 CPS technology has made a multitude of medical advancements possible.
 From a smart monitoring system that tracks cancer patients’ response to treatment
 to a smart continuous tool that sends data on glucose levels to the wearer’s
 smartphone, the field of health care has greatly improved as a result of CPS science
 and technology.
+
 Challenges and risks in Cyber-Physical Systems related to Industry 4.0 are:
  Data protection and data security.
  Lack of benefit quantification.
@@ -333,9 +357,12 @@ Challenges and risks in Cyber-Physical Systems related to Industry 4.0 are:
  Industrial broadband structure.
  Industrial espionage/sabotage.
  Production outages due to non availability of data.
+
+
 Aim:
 To study the MQTT Protocol and examine the components of MQTT protocol.
 Introduction:
+
 MQTT stands for Message Queuing Telemetry Transport. It is an extremely lightweight
 and publish-subscribe messaging transport protocol. This protocol is useful for the connection
 with the remote location where the bandwidth is a premium. It is a publish and subscribe
@@ -343,6 +370,7 @@ system where we can publish and receive the messages as a client. It makes it ea
 communication between multiple devices. It is a simple messaging protocol designed for the
 constrained devices and with low bandwidth, so it's a perfect solution for the internet of
 things applications.
+
 Characteristics of MQTT
 o It is a machine-to-machine protocol, i.e., it provides communication between the
 devices.
@@ -355,11 +383,13 @@ o It provides faster data transmission, like how WhatsApp/messenger provides a f
 delivery. It's a real-time messaging protocol.
 o It allows the clients to subscribe to the narrow selection of topics so that they can
 receive the information they are looking for.
+
 Components of MQTT
 o Message
 o Client
 o Server or Broker
 o TOPIC
+
 Message
 The message is the data that is carried out by the protocol across the network for the
 application. When the message is transmitted over the network, then the message contains the
@@ -368,27 +398,34 @@ following parameters:
 2. Quality of Service (QoS)
 3. Collection of Properties
 4. Topic Name
+
 Client
 In MQTT, the subscriber and publisher are the two roles of a client. The clients subscribe to
 the topics to publish and receive messages.
 Publish: When the client sends the data to the server, then we call this operation as a publish.
 Subscribe: When the client receives the data from the server, then we call this operation a
 subscription.
+
 Server
+
 The device or a program that allows the client to publish the messages and subscribe to the
 messages. A server accepts the network connection from the client, accepts the messages
 from the client, processes the subscribe and unsubscribe requests, forwards the application
 messages to the client, and closes the network connection from the client.
+
 TOPIC
 The label provided to the message is checked against the subscription known by the server is
 known as TOPIC.
+
 MQTT Message Format
 The MQTT uses the command and the command acknowledgment format, which means that
 each command has an associated acknowledgment.
+
 MQTT Packet Structure
 The MQTT message format consists of 2 bytes fixed header, which is present in all the
 MQTT packets. The second field is a variable header, which is not always present. The third
 field is a payload, which is also not always present. The payload field basically contains the
 data which is being sent.
+
 Conclusion:
 Thus,MQTT protocol and its components are studied and examined.
