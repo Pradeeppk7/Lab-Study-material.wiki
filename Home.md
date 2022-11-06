@@ -17,6 +17,7 @@ environment).
 • It is a transducer that converts energy from one form to another for any
 measurement or control purpose
 Ex. A Temperature sensor
+`
 Actuator: An actuator is a component of machines that is responsible for moving or controlling
 a mechanism or system. An actuator requires a control signal and source of energy. The control
 signal is relatively low energy and may be electric voltage or current, pneumatic or hydraulic
@@ -25,6 +26,9 @@ Actuator is used for output. It is a transducer that may be either mechanical or
 converts signals to corresponding physical actions.
 I/O subsystem: The I/O sub system of the embedded system facilitates the interaction of
 embedded system with the external world
+
+
+
 LED (Light Emitting Diode):
 LED is an important output device for visual indication in any embedded system.LED used as
 an indicator for the status of various signals or situations. LED is a p-n junction diode and
@@ -38,6 +42,7 @@ the port pin sources the current to the LED when it is at logic high(i.e. 1).
 The Cathode of LED is connected to the port pin and Anode to Vcc : Here the port pin sinks
 the current and the LED is turned ON when the port pin is at Logic low (i.e. 0)
 Segment LED display:
+
 • It is the most basic electronic display device that can display digits from 0-9.
 • They find wide application in devices that display numeric information like digital 
 clocks,radio, microwave ovens, electronic meters etc.
@@ -47,6 +52,7 @@ pattern to display these digits.
 'h'and is identified by its name.
 • Seven LEDs 'a' to 'g' are used to display the numerals while eighth LED 'h' is used
 to display the dot/decimal.
+
 A seven segment is generally available in ten pin package. While eight pins correspond to the
 eight LEDs, the remaining two pins (at middle) are common and internally shorted. These
 segments come in two configurations, namely, Common cathode (CC) and Common anode (CA).
@@ -54,6 +60,8 @@ In CC configuration, the negative terminals of all LEDs are connected to the com
 common is connected to ground and a particular LED glows when its corresponding pin is given
 high. In CA arrangement, the common pin is given a high logic and the LED pins are given low
 to display a number.
+
+
 Pin diagram:
 For common cathode configurations, the anode of each LED segment is connected to the port pins 
 of
@@ -62,6 +70,8 @@ to the SV supply voltage through a current limiting resistor and the cathodé of
 connected to the respective port pin lines. For an LED segment to lit in the Common anode LED 
 configuration, the port pin to which the cathode of the LED segment is connected should be at logic
 0.
+
+
 7 – segment LED display is popular choice for low cost embedded applications like, public
 telephone call monitoring devices, point of scale terminals, etc..
 Optocoupler: Optocoupler is , also called photocoupler, or optical isolator, is a component that
@@ -75,6 +85,8 @@ receiver, which converts the modulated light or IR back into an electrical signa
 light, the input and output circuits are electrically isolated from each other.
 Optocoupler is available as ICs from different semiconductor manufacturers. The MCT2M IC from
 Fairchild semiconductor is an example for optocoupler IC.
+
+
 STEPPER MOTOR
 A stepper motor 1s an electro-mechanical device which generates discrete displacement (motion) in 
 response, to de electrical signals. It differs from the normal de motor in its operation. The de motor 
@@ -85,6 +97,8 @@ mechanism of a printer/fax makes use of stepper motors for its functioning.
 Based on the coil winding arrangements, a two-phase stepper motor is classified into two. They are:
 1. Unipolar
 2. Bipolar
+
+
 1. Unipolar
 A unipolar stepper motor contains two windings per phase. The direction of rotation (clockwise 
 or anticlockwise) of a stepper motor is controlled by changing the direction of current flow. 
@@ -94,6 +108,8 @@ coils are connected.
 Figure 2.18 illustrates the working of a two-phase unipolar stepper motor.
 The coils are represented as A, B, C and D. Coils A and C carry current in opposite directions for 
 phase 1 (only one of them will be carrying current one at a time)
+
+
 2.Bipolar:
 A bipolar stepper motor contains single winding per phase.For reversing the motor rotation the 
 current flow through the winding is reversed dynamically. It requires complex circuitry for current 
