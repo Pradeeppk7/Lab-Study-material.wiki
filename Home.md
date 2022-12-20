@@ -1,7 +1,12 @@
 Tinkercad  links
+[Development of Ecommerce system using MEAN stack  with Nx Monorepo.pptx](https://github.com/Pradeeppk7/Lab-Study-material/files/10264265/Development.of.Ecommerce.system.using.MEAN.stack.with.Nx.Monorepo.pptx)
+[Development of Ecommerce system using MEAN stack  with Nx Monorepo, Phase-1.docx](https://github.com/Pradeeppk7/Lab-Study-material/files/10264270/Development.of.Ecommerce.system.using.MEAN.stack.with.Nx.Monorepo.Phase-1.docx)
+
 
 Exp-1. https://www.tinkercad.com/things/iX6cxyM5oM3?sharecode=ZqbKrEaFZ88eufWapzbPV5SNfERv3zGbtemjNQWznpM
-2. https://www.tinkercad.com/things/1c1UipV0Co0?sharecode=23WXdDVSe0TQjVP_MJdt68Ca65wvSZzYsoBurG0qWz4
+2. https://www.tinkercad.com/things/1c1UipV0Co0
+[Development of Ecommerce system using MEAN stack  with Nx Monorepo.pptx](https://github.com/Pradeeppk7/Lab-Study-material/files/10264263/Development.of.Ecommerce.system.using.MEAN.stack.with.Nx.Monorepo.pptx)
+?sharecode=23WXdDVSe0TQjVP_MJdt68Ca65wvSZzYsoBurG0qWz4
 3. https://www.tinkercad.com/things/9gixJgcodAU?sharecode=AY04ygU460jRIgNHwFcmn-z6oh4Xae-mBIVOBHfkcOE
 4. https://www.tinkercad.com/things/hHA62SyGGl9?sharecode=WLCeIEVPn2ptodnsfwVcECoJTtYym8NhkEdr5Ow6Eso
 5. https://www.tinkercad.com/things/ftaa8xqEYGU?sharecode=K0aGyf9v4lLZRiwUZP92-LUAMySVpCeev6BJApYSIaQ
